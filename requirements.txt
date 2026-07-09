@@ -1,0 +1,9 @@
+# Keep this file small while the project is only a skeleton.
+flask>=3.0
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.0
+pytest>=8.0
+soundfile>=0.12
+torch>=2.0
+torchaudio>=2.0
